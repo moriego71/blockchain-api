@@ -2,9 +2,8 @@
 
 API REST construida en Node.js que implementa una blockchain simplificada con arquitectura en capas, persistencia desacoplada y reconstrucción de entidades desde almacenamiento.
 
----
 
-## 📌 Descripción
+Descripción
 
 Este proyecto simula el comportamiento de una blockchain desde el backend:
 
@@ -16,9 +15,8 @@ Este proyecto simula el comportamiento de una blockchain desde el backend:
 - Persistencia en archivo JSON
 - Reconstrucción de objetos (hydration)
 
----
 
-## 🧱 Arquitectura
+Arquitectura
 
 El sistema está diseñado con una **arquitectura en capas**:
 
@@ -50,8 +48,6 @@ Domain (Blockchain)
 Repository
 ↓
 Response
-
-
 
 
 
