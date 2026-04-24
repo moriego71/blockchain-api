@@ -194,6 +194,16 @@ Proyecto orientado a construir un perfil profesional en backend blockchain, con 
 
 
 
+Instalación:
+
+npm install
+
+Ejecutar:
+
+node src/server.js
+
+
+
 Autor: Diego Moreno
 (Proyecto desarrollado como práctica profesional para portfolio técnico).
 
