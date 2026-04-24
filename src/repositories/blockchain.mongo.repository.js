@@ -1,4 +1,6 @@
 // blockchain.mongo.repository.js
+// MongoDB repository implementation (prepared for future integration)
+
 
 const { MongoClient } = require('mongodb');
 const BlockchainRepository = require('./blockchain.repository');

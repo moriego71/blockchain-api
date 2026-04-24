@@ -53,3 +53,5 @@ class FileBlockchainRepository extends BlockchainRepository {
 }
 
 module.exports = FileBlockchainRepository;
+
+// Implementé un FileRepository que persiste la blockchain en JSON. Extiende una abstracción común, lo que permite cambiar la implementación sin afectar el service. Maneja errores básicos, validación estructural y creación dinámica del path.
